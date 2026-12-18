@@ -14,11 +14,13 @@ jobs:
       matrix:
         python: ["3.11", "3.12", "3.13"]
     env:
-      # tests and the demo never use real data: everything lives in the runner's temp folder
-      RAI3_HOME: ${{ runner.temp }}/rai3-home
-      RAI3_DEMO_HOME: ${{ runner.temp }}/rai3-demo
       RAI3_OFFLINE: "1"
     steps:
+      - name: Isolated data folders
+        # tests and the demo never use real data: everything lives in the runner's temp folder
+        run: |
+          echo "RAI3_HOME=$RUNNER_TEMP/rai3-home" >> "$GITHUB_ENV"
+          echo "RAI3_DEMO_HOME=$RUNNER_TEMP/rai3-demo" >> "$GITHUB_ENV"
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
