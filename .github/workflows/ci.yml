@@ -1,21 +1,48 @@
 name: tests
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     strategy:
+      fail-fast: false            # every supported Python version reports its own result
       matrix:
         python: ["3.11", "3.12", "3.13"]
+    env:
+      # tests and the demo never use real data: everything lives in the runner's temp folder
+      RAI3_HOME: ${{ runner.temp }}/rai3-home
+      RAI3_DEMO_HOME: ${{ runner.temp }}/rai3-demo
+      RAI3_OFFLINE: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      # third-party apt sources on the runner image occasionally fail to refresh; poppler comes from Ubuntu's own archive
-      - run: (sudo apt-get update || true) && sudo apt-get install -y poppler-utils
-      - run: python -m pip install -r requirements.txt
-      - run: python -m playwright install --with-deps chromium
-      - run: python -m pytest -q tests
-      - run: RAI3_PYTHON=$(which python) RAI3_DEMO_HOME=$RUNNER_TEMP/demo bin/rai3 demo
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Remove third-party apt sources not needed here
+        # the runner image ships extra apt repositories (e.g. packages.microsoft.com) that sometimes fail to refresh
+        # (403 / unsigned), which aborts `apt-get update`; this project only needs Ubuntu's own archive
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+          ls /etc/apt/sources.list.d/ || true
+      - name: System packages (poppler)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Versions and prerequisite check
+        run: |
+          python --version
+          pdftotext -v 2>&1 | head -1
+          RAI3_PYTHON=$(which python) bin/rai3 doctor || true
+      - name: Test suite
+        run: python -m pytest -q tests
+      - name: Offline demo (must prepare a package and record zero submissions)
+        run: RAI3_PYTHON=$(which python) bin/rai3 demo
