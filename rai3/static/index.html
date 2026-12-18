@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume AI V3 — Control Center</title><link rel="stylesheet" href="/app.css"></head>
+<body>
+<header>
+  <div class="brand">Resume AI <b>V3</b> <span class="muted">· local control center · nothing is submitted or sent automatically</span></div>
+  <nav>
+    <button data-tab="ready" class="on">Applications cleared <span id="n-ready" class="pill">0</span></button>
+    <button data-tab="submitted">Submitted applications <span id="n-sub" class="pill">0</span></button>
+    <button data-tab="agents">Agent activity</button>
+  </nav>
+  <button id="estop" class="danger">Emergency stop</button>
+</header>
+<main>
+  <section id="ready" class="tab on">
+    <div id="countries" class="filters"></div>
+    <div id="tier-a" class="counts ats-counts"></div>
+    <div id="ats-counts" class="counts ats-counts"></div>
+    <div id="counts" class="counts"></div>
+    <h3 class="sub ok-h">Cleared — passed ATS validation, factual currency and independent review (safe to review and submit yourself)</h3>
+    <div id="ready-list"></div>
+    <h3 class="sub">Held or undergoing corrections — NOT counted as ready <span id="n-held" class="pill">0</span></h3>
+    <div id="held-list"></div>
+    <h3 class="sub">Needs your decision — not ready, not counted (eligibility/fit review, quality-held packages) <span id="n-dec" class="pill">0</span></h3>
+    <div id="decision-list"></div>
+  </section>
+  <section id="submitted" class="tab"><div id="sub-list"></div></section>
+  <section id="agents" class="tab"><div id="agent-list"></div></section>
+</main>
+<div id="drawer" class="drawer"><button class="close" onclick="closeDrawer()">✕</button><div id="drawer-body"></div></div>
+<script>window.RAI3_TOKEN = "__TOKEN__";</script>
+<script src="/app.js"></script>
+</body></html>

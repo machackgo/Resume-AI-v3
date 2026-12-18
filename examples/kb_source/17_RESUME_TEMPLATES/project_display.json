@@ -1,0 +1,48 @@
+{
+  "_doc": "How each project is printed (title, dates, context line, stack, link, section).",
+  "PRJ-EXAPI": {
+    "title": "Evidence Tracker API",
+    "dates": "Jan – May 2026",
+    "context": "Independent project",
+    "stack": [
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "url": "https://example.com/evidence-tracker",
+    "section": "projects"
+  },
+  "PRJ-EXRAG": {
+    "title": "Course Q&A Retrieval Assistant",
+    "dates": "Sep – Dec 2025",
+    "context": "NLP course project · team of 3",
+    "stack": [
+      "Sentence Transformers",
+      "BM25"
+    ],
+    "url": null,
+    "section": "projects"
+  },
+  "PRJ-EXCHURN": {
+    "title": "Churn Prediction Model",
+    "dates": "Feb – Apr 2025",
+    "context": "Machine learning course project",
+    "stack": [
+      "LightGBM",
+      "pandas"
+    ],
+    "url": null,
+    "section": "projects"
+  },
+  "PRJ-EXAGENT": {
+    "title": "Study Planner Agent",
+    "dates": "Jun – Aug 2026",
+    "context": "Independent project",
+    "stack": [
+      "Claude API",
+      "Pydantic"
+    ],
+    "url": null,
+    "section": "projects"
+  }
+}

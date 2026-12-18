@@ -1,0 +1,30 @@
+{
+  "_privacy": "Self-reported; read locally, never sent to a model, never printed in documents.",
+  "status": "self_reported",
+  "citizen_of": [],
+  "authorized_without_sponsorship": [],
+  "requires_sponsorship": {
+    "US": true,
+    "CA": true,
+    "UK": true,
+    "DE": true,
+    "AE": true,
+    "AU": true
+  },
+  "holds_security_clearance": false,
+  "languages": [
+    "English"
+  ],
+  "availability": {
+    "employment_type": "full-time",
+    "coursework_completion": "2027-05-31",
+    "degree_conferral": "2027-05-31",
+    "note": "Available from June 2027"
+  },
+  "united_states": {
+    "standing_form_answers": {
+      "authorized_to_work": "Yes (student work authorization; verify per role)",
+      "requires_sponsorship_now_or_future": "Yes"
+    }
+  }
+}

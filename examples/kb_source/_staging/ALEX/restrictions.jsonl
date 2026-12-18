@@ -1,0 +1,2 @@
+{"schema_version": 1, "restriction_id": "RST-ALX-01", "kind": "never_claim", "rule": "Never claim Kubernetes experience.", "pattern": "\\bkubernetes\\b", "reason": "No evidence in this KB.", "applies_to": []}
+{"schema_version": 1, "restriction_id": "RST-ALX-02", "kind": "never_claim", "rule": "Never present a course project as employment.", "pattern": "\\bintern(ship)? at example university\\b", "reason": "Projects are not employment.", "applies_to": []}

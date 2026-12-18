@@ -1,0 +1,35 @@
+{
+  "header": {
+    "name": "Alex Rivera",
+    "location": "Springfield, USA",
+    "phone": "(555) 010-0000",
+    "email": "alex@example.com",
+    "links": [
+      {
+        "label": "github.com/example",
+        "url": "https://github.com/example"
+      },
+      {
+        "label": "linkedin.com/in/example",
+        "url": "https://www.linkedin.com/in/example"
+      }
+    ]
+  },
+  "education": [
+    {
+      "school": "Example University",
+      "place": "Springfield, USA",
+      "degree": "M.S. Computer Science",
+      "dates": "Aug 2025 – May 2027 (expected)",
+      "status": "in_progress"
+    },
+    {
+      "school": "Example Institute of Technology",
+      "place": "Springfield, USA",
+      "degree": "B.S. Computer Science",
+      "dates": "2021 – 2025",
+      "status": "completed"
+    }
+  ],
+  "experience": []
+}

@@ -1,0 +1,28 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+# Secrets and local configuration: never commit
+.env
+.env.*
+!.env.example
+# Personal data must live in RAI3_HOME (default ~/.resume-ai-v3), never in the repository
+*.db
+*.db-journal
+*.sqlite3
+data/
+artifacts/
+logs/
+run/
+my_kb/
+kb_source_private/
+owner_profile.json
+config.json
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

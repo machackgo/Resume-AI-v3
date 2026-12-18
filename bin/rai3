@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Resume AI v3 launcher. Uses $RAI3_PYTHON, else the project virtual environment (.venv), else python3 on PATH.
+REPO="$(cd "$(dirname "$(readlink -f "$0" 2>/dev/null || echo "$0")")/.." && pwd)"
+if [ -n "$RAI3_PYTHON" ]; then PY="$RAI3_PYTHON"
+elif [ -x "$REPO/.venv/bin/python" ]; then PY="$REPO/.venv/bin/python"
+else PY="$(command -v python3)"; fi
+[ -f "$REPO/.env" ] && set -a && . "$REPO/.env" && set +a
+cd "$REPO" && exec "$PY" -m rai3.cli "$@"

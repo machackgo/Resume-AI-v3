@@ -1,0 +1,15 @@
+{
+  "_doc": "Per-candidate presentation facts used by rai3/profile.py. All fields optional.",
+  "degree_line": "M.S. Computer Science, Example University (expected May 2027)",
+  "graduation_note": "May 2027",
+  "coursework": {
+    "default": [
+      "Machine Learning",
+      "Natural Language Processing",
+      "Distributed Systems"
+    ]
+  },
+  "global_projects": [],
+  "no_developed_projects": {},
+  "bachelor_degree_note": "B.S. Computer Science, Example Institute of Technology (2025)"
+}

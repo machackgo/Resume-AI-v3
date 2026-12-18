@@ -1,0 +1,169 @@
+{
+ "code": "AU",
+ "name": "Australia",
+ "worker_id": "worker-au",
+ "location_patterns": [
+  "australia|sydney|melbourne|brisbane|perth|canberra|adelaide|hobart|darwin|gold coast|\\bnsw\\b|\\bqld\\b|\\bvic\\b,|,\\s?act\\b|\\baus\\b"
+ ],
+ "candidate_status_key": null,
+ "currency": "AUD",
+ "eligibility_extra_conflict": [
+  "\\brequire[sd]?\\s+current\\s+(?:full\\s+)?australian\\s+work(?:ing)?\\s+rights\\b|\\bcurrent\\s+(?:full\\s+)?australian\\s+work(?:ing)?\\s+rights\\b[^.]{0,40}\\bto be considered\\b",
+  "australian citizen(?:ship)?(?: or permanent resident)? (?:is )?required|must be an australian citizen",
+  "baseline (?:security )?clearance|nv1|nv2",
+  "(?:full|unrestricted|existing) (?:australian )?(?:working|work) rights",
+  "\\b(?:ability|able|eligible|eligibility) to (?:obtain|acquire|hold|gain)(?: and maintain)? (?:a |an )?(?:\\w+ ){0,3}(?:security )?clearance\\b",
+  "\\bagsva\\b",
+  "\\baustralian government (?:security )?clearance\\b",
+  "\\baustralian citizens?(?: or (?:australian )?permanent residents?)?\\b[^.]{0,30}\\bonly\\b",
+  "\\bmust (?:be|hold)[^.]{0,30}\\baustralian (?:citizen|citizenship|permanent residen)",
+  "\\bcitizenship (?:is )?(?:a )?(?:requirement|required|mandatory)\\b"
+ ],
+ "document_conventions": {
+  "resume_term": "resume / CV",
+  "pages_default": 1,
+  "photo": "never",
+  "personal_data": "no date of birth, photo"
+ },
+ "manual_sources": [
+  "SEEK (manual)",
+  "LinkedIn Jobs (manual)",
+  "Indeed Australia (manual)",
+  "Jora (manual)"
+ ],
+ "official_references": [
+  "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+  "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482"
+ ],
+ "eligibility": {
+  "conflict_patterns": [
+   "\\brequire[sd]?\\s+current\\s+(?:full\\s+)?australian\\s+work(?:ing)?\\s+rights\\b|\\bcurrent\\s+(?:full\\s+)?australian\\s+work(?:ing)?\\s+rights\\b[^.]{0,40}\\bto be considered\\b",
+   "(?:not|unable to|cannot|can't|won't|will not|do not|does not)\\s+(?:provide|offer|support|sponsor)[^.]{0,40}(?:sponsor|visa)",
+   "without (?:the need for |requiring )?(?:current or future )?(?:visa )?sponsorship",
+   "sponsorship (?:is )?not (?:available|provided|offered)",
+   "no (?:visa )?sponsorship",
+   "must (?:already )?(?:have|hold|possess) (?:the )?(?:full |unrestricted )?(?:right|authori[sz]ation) to work",
+   "australian citizen(?:ship)?(?: or permanent resident)? (?:is )?required|must be an australian citizen",
+   "baseline (?:security )?clearance|nv1|nv2",
+   "(?:full|unrestricted|existing) (?:australian )?(?:working|work) rights",
+   "\\b(active|current|existing|valid)\\s+(security\\s+)?clearance\\b",
+   "\\bsecurity clearance\\b[^.]{0,30}\\b(required|must|mandatory)\\b",
+   "\\b(eligible|able) to (obtain|hold) (a )?(security )?clearance\\b",
+   "\\b(?:ability|able|eligible|eligibility) to (?:obtain|acquire|hold|gain)(?: and maintain)? (?:a |an )?(?:\\w+ ){0,3}(?:security )?clearance\\b",
+   "\\bagsva\\b",
+   "\\baustralian government (?:security )?clearance\\b",
+   "\\baustralian citizens?(?: or (?:australian )?permanent residents?)?\\b[^.]{0,30}\\bonly\\b",
+   "\\bmust (?:be|hold)[^.]{0,30}\\baustralian (?:citizen|citizenship|permanent residen)",
+   "\\bcitizenship (?:is )?(?:a )?(?:requirement|required|mandatory)\\b"
+  ],
+  "support_patterns": [
+   "(?:we|will|can|able to) (?:provide|offer|support|sponsor)[^.]{0,30}(?:visa|sponsorship)",
+   "visa sponsorship (?:is )?(?:available|provided|offered)"
+  ],
+  "candidate_facts_source": "KB 02_EMPLOYMENT/EMPLOYMENT_CONSTRAINTS.json (owner_reported; never document-verified)",
+  "rule": "Explicit employer conflict with owner-reported status -> REJECT. Employer silent -> MANUAL_REVIEW (eligibility unconfirmed); documents may still be prepared under the owner policy of 2026-10-12. Never infer immigration status from nationality, location or enrolment."
+ },
+ "official_references_status": "Pointers only. Not legally verified in this build; the candidate or an adviser must confirm current rules.",
+ "target_titles": [
+  "AI Engineer",
+  "Applied AI Engineer",
+  "Machine Learning Engineer",
+  "LLM Engineer",
+  "Generative AI Engineer",
+  "Agentic AI Engineer",
+  "AI Research Engineer",
+  "AI Infrastructure Engineer",
+  "Software Engineer",
+  "Software Engineer, AI/ML",
+  "Full-Stack AI Engineer",
+  "Backend Software Engineer",
+  "MLOps Engineer",
+  "ML Systems Engineer",
+  "Data Engineer",
+  "Cloud Engineer",
+  "Junior MLOps Engineer",
+  "Machine Learning Operations Engineer",
+  "ML Platform Engineer",
+  "ML Infrastructure Engineer",
+  "Model Deployment Engineer",
+  "Model Serving Engineer",
+  "ML Reliability Engineer",
+  "DevOps Engineer",
+  "Junior DevOps Engineer",
+  "Graduate DevOps Engineer",
+  "Cloud Infrastructure Engineer",
+  "Platform Engineer",
+  "Junior Platform Engineer",
+  "CI/CD Engineer",
+  "Build and Release Engineer",
+  "Cloud Automation Engineer",
+  "AI Platform Engineer",
+  "LLM Infrastructure Engineer",
+  "GPU Infrastructure Engineer",
+  "HPC Software Engineer",
+  "Research Infrastructure Engineer",
+  "AI Deployment Engineer",
+  "AI Systems Engineer",
+  "Junior Site Reliability Engineer",
+  "Graduate Site Reliability Engineer",
+  "Infrastructure Software Engineer",
+  "Systems Engineer",
+  "Production Engineer",
+  "Developer Productivity Engineer",
+  "Software Automation Engineer",
+  "Test Automation Engineer"
+ ],
+ "employment_type": "full_time_only",
+ "discovery": {
+  "max_new_per_cycle": 25,
+  "board_cache_ttl_s": 1800,
+  "pause_between_requests_s": 1.0
+ },
+ "_location_note": "'WA' and 'SA' deliberately excluded: they match Washington state (Seattle, WA / Bellevue, WA). Perth and Adelaide match by city name. Fixed 2026-12-13.",
+ "role_families": {
+  "MLOps and ML Platforms": [
+   "MLOps Engineer",
+   "Junior MLOps Engineer",
+   "Machine Learning Operations Engineer",
+   "ML Platform Engineer",
+   "ML Systems Engineer",
+   "ML Infrastructure Engineer",
+   "Model Deployment Engineer",
+   "Model Serving Engineer",
+   "ML Reliability Engineer"
+  ],
+  "DevOps and Cloud": [
+   "DevOps Engineer",
+   "Junior DevOps Engineer",
+   "Graduate DevOps Engineer",
+   "Cloud Engineer",
+   "Cloud Infrastructure Engineer",
+   "Platform Engineer",
+   "Junior Platform Engineer",
+   "CI/CD Engineer",
+   "Build and Release Engineer",
+   "Cloud Automation Engineer"
+  ],
+  "AI Infrastructure and HPC": [
+   "AI Infrastructure Engineer",
+   "AI Platform Engineer",
+   "LLM Infrastructure Engineer",
+   "GPU Infrastructure Engineer",
+   "HPC Software Engineer",
+   "Research Infrastructure Engineer",
+   "AI Deployment Engineer",
+   "AI Systems Engineer"
+  ],
+  "Reliability and Automation": [
+   "Junior Site Reliability Engineer",
+   "Graduate Site Reliability Engineer",
+   "Infrastructure Software Engineer",
+   "Systems Engineer",
+   "Production Engineer",
+   "Developer Productivity Engineer",
+   "Software Automation Engineer",
+   "Test Automation Engineer"
+  ]
+ },
+ "_role_families": "Owner 2026-12-16: permanent MLOps/DevOps/Cloud/ML-infrastructure/reliability search families (discovery title filter rai3/discovery.py ROLE, ranking rai3/priority.py TARGET, deep-research targets, MLOps/AI-infra resume template)."
+}

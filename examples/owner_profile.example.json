@@ -1,0 +1,19 @@
+{
+  "_note": "Copy to $RAI3_HOME/owner_profile.json and replace with YOUR facts. Used only to pre-fill simple form fields (name, email, links, education) in the visible browser hand-off and to judge degree/graduation requirements. Never sent to job sites automatically; you review every field before you submit.",
+  "first_name": "Alex",
+  "last_name": "Rivera",
+  "full_name": "Alex Rivera",
+  "email": "alex@example.com",
+  "phone": "(555) 010-0000",
+  "country_of_residence": "United States",
+  "country_aliases": ["USA", "US", "United States of America"],
+  "current_location": "Springfield, USA",
+  "linkedin": "https://www.linkedin.com/in/example",
+  "github": "https://github.com/example",
+  "portfolio": null,
+  "education": [{"school": "Example University", "school_aliases": [], "degree": "Master of Science", "degree_aliases": ["M.S.", "MS"],
+                 "discipline": "Computer Science", "start": "2025-08", "end": "2027-05"}],
+  "expected_graduation": "May 2027",
+  "project_links": [{"url": "https://example.com/evidence-tracker", "what": "Evidence Tracker API"}],
+  "availability": "June 2027"
+}

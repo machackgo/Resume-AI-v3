@@ -1,0 +1,14 @@
+{
+  "_doc": "Optional: per resume template, how strongly to prefer each project (0-1; default 0.3).",
+  "A_AI_ML_ENGINEER": {
+    "PRJ-EXRAG": 1.0,
+    "PRJ-EXAGENT": 0.9,
+    "PRJ-EXCHURN": 0.7,
+    "PRJ-EXAPI": 0.6
+  },
+  "D_SOFTWARE_ENGINEER": {
+    "PRJ-EXAPI": 1.0,
+    "PRJ-EXAGENT": 0.7,
+    "PRJ-EXRAG": 0.6
+  }
+}

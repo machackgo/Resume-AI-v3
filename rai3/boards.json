@@ -1,0 +1,553 @@
+{
+ "note": "Public employer ATS boards (documented, unauthenticated JSON APIs). country_counts = postings per country seen by the 2026-12-12 probe (all titles, not only matches); used to route boards to country workers. Re-run `rai3 boards-probe` to refresh.",
+ "probed_at": "2026-12-12T23:55:00Z",
+ "boards": [
+  {
+   "ats": "greenhouse",
+   "board": "anthropic",
+   "company": "Anthropic",
+   "country_counts": {
+    "US": 554,
+    "UK": 53,
+    "AU": 20,
+    "DE": 16,
+    "CA": 3
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "databricks",
+   "company": "Databricks",
+   "country_counts": {
+    "US": 334,
+    "UK": 49,
+    "DE": 35,
+    "AU": 28,
+    "CA": 20,
+    "AE": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "stripe",
+   "company": "Stripe",
+   "country_counts": {
+    "US": 304,
+    "DE": 12,
+    "UK": 41,
+    "AU": 16,
+    "CA": 68
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "scaleai",
+   "company": "Scale AI",
+   "country_counts": {
+    "US": 124,
+    "CA": 6,
+    "UK": 21,
+    "AE": 4
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "togetherai",
+   "company": "Together AI",
+   "country_counts": {
+    "US": 65,
+    "UK": 3
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "figma",
+   "company": "Figma",
+   "country_counts": {
+    "US": 98,
+    "DE": 7,
+    "UK": 17
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "datadog",
+   "company": "Datadog",
+   "country_counts": {
+    "US": 215,
+    "AU": 11,
+    "AE": 4,
+    "UK": 20,
+    "DE": 5,
+    "CA": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "mongodb",
+   "company": "MongoDB",
+   "country_counts": {
+    "US": 143,
+    "AU": 15,
+    "DE": 11,
+    "UK": 12,
+    "AE": 2,
+    "CA": 19
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "gitlab",
+   "company": "GitLab",
+   "country_counts": {
+    "UK": 37,
+    "CA": 39,
+    "AU": 8,
+    "US": 102,
+    "DE": 10,
+    "AE": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "n26",
+   "company": "N26",
+   "country_counts": {
+    "DE": 16
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "celonis",
+   "company": "Celonis",
+   "country_counts": {
+    "US": 67,
+    "DE": 60,
+    "UK": 18,
+    "CA": 2,
+    "AE": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "helsing",
+   "company": "Helsing",
+   "country_counts": {
+    "UK": 37,
+    "DE": 120,
+    "US": 16
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "samsara",
+   "company": "Samsara",
+   "country_counts": {
+    "CA": 29,
+    "DE": 7,
+    "US": 144,
+    "UK": 25
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "reddit",
+   "company": "Reddit",
+   "country_counts": {
+    "UK": 13,
+    "CA": 7,
+    "US": 149,
+    "AU": 2,
+    "DE": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "elastic",
+   "company": "Elastic",
+   "country_counts": {
+    "US": 97,
+    "AU": 5,
+    "DE": 7,
+    "CA": 29,
+    "UK": 28
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "twilio",
+   "company": "Twilio",
+   "country_counts": {
+    "US": 48,
+    "AU": 3,
+    "UK": 7,
+    "CA": 5
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "affirm",
+   "company": "Affirm",
+   "country_counts": {
+    "US": 102,
+    "CA": 73,
+    "UK": 15
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "robinhood",
+   "company": "Robinhood",
+   "country_counts": {
+    "US": 162,
+    "CA": 14,
+    "UK": 5
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "instacart",
+   "company": "Instacart",
+   "country_counts": {
+    "US": 109,
+    "CA": 46
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "coinbase",
+   "company": "Coinbase",
+   "country_counts": {
+    "US": 190,
+    "AU": 1,
+    "UK": 12,
+    "CA": 9,
+    "AE": 3,
+    "DE": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "sambanovasystems",
+   "company": "SambaNova Systems",
+   "country_counts": {
+    "US": 81,
+    "UK": 2
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "polyai",
+   "company": "PolyAI",
+   "country_counts": {
+    "UK": 5,
+    "US": 4,
+    "CA": 1
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "monzo",
+   "company": "Monzo",
+   "country_counts": {
+    "UK": 53
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "contentful",
+   "company": "Contentful",
+   "country_counts": {
+    "US": 28,
+    "DE": 3,
+    "UK": 10
+   }
+  },
+  {
+   "ats": "greenhouse",
+   "board": "careem",
+   "company": "Careem",
+   "country_counts": {
+    "AE": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "country_counts": {
+    "US": 684,
+    "UK": 47,
+    "DE": 18,
+    "AU": 10,
+    "AE": 4,
+    "CA": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "cohere",
+   "company": "Cohere",
+   "country_counts": {
+    "US": 63,
+    "CA": 73,
+    "UK": 25,
+    "AE": 4,
+    "DE": 10
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "harvey",
+   "company": "Harvey",
+   "country_counts": {
+    "UK": 25,
+    "US": 214,
+    "CA": 9,
+    "DE": 14,
+    "AU": 13,
+    "AE": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "perplexity",
+   "company": "Perplexity",
+   "country_counts": {
+    "US": 124,
+    "UK": 36,
+    "CA": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "replit",
+   "company": "Replit",
+   "country_counts": {
+    "US": 31,
+    "UK": 2
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "sierra",
+   "company": "Sierra",
+   "country_counts": {
+    "US": 119,
+    "UK": 34,
+    "CA": 11,
+    "DE": 3,
+    "AU": 3
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "decagon",
+   "company": "Decagon",
+   "country_counts": {
+    "US": 69,
+    "UK": 6,
+    "AU": 5,
+    "DE": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "fireworks",
+   "company": "Fireworks AI",
+   "country_counts": {
+    "US": 51,
+    "UK": 13
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "applied",
+   "company": "Applied Intuition",
+   "country_counts": {
+    "UK": 18,
+    "DE": 22,
+    "US": 4,
+    "AU": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "synthesia",
+   "company": "Synthesia",
+   "country_counts": {
+    "US": 7,
+    "UK": 11,
+    "DE": 3
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "elevenlabs",
+   "company": "ElevenLabs",
+   "country_counts": {
+    "US": 32,
+    "UK": 32,
+    "DE": 9,
+    "AE": 3,
+    "CA": 3,
+    "AU": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "n8n",
+   "company": "n8n",
+   "country_counts": {
+    "UK": 48,
+    "DE": 50,
+    "US": 23
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "langchain",
+   "company": "LangChain",
+   "country_counts": {
+    "US": 76,
+    "UK": 13,
+    "DE": 2,
+    "AU": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "modal",
+   "company": "Modal",
+   "country_counts": {
+    "US": 45,
+    "UK": 10
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "baseten",
+   "company": "Baseten",
+   "country_counts": {
+    "US": 105,
+    "CA": 24,
+    "UK": 6
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "relevanceai",
+   "company": "Relevance AI",
+   "country_counts": {
+    "AU": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "lorikeet",
+   "company": "Lorikeet",
+   "country_counts": {
+    "US": 7,
+    "AU": 6,
+    "UK": 3
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "marshmallow",
+   "company": "Marshmallow",
+   "country_counts": {
+    "UK": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "parloa",
+   "company": "Parloa",
+   "country_counts": {
+    "US": 13,
+    "DE": 21,
+    "UK": 4
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "black-forest-labs",
+   "company": "Black Forest Labs",
+   "country_counts": {
+    "US": 11,
+    "DE": 14,
+    "UK": 2
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "poolside",
+   "company": "Poolside",
+   "country_counts": {
+    "UK": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "cognition",
+   "company": "Cognition",
+   "country_counts": {
+    "US": 74,
+    "UK": 14,
+    "DE": 1,
+    "AU": 5,
+    "AE": 1
+   }
+  },
+  {
+   "ats": "ashby",
+   "board": "writer",
+   "company": "Writer",
+   "country_counts": {
+    "UK": 15,
+    "US": 35
+   }
+  },
+  {
+   "ats": "lever",
+   "board": "palantir",
+   "company": "Palantir",
+   "country_counts": {
+    "UK": 42,
+    "US": 163,
+    "DE": 1,
+    "AU": 2,
+    "AE": 1
+   }
+  },
+  {
+   "ats": "lever",
+   "board": "binance",
+   "company": "Binance",
+   "country_counts": {
+    "AE": 1
+   }
+  },
+  {
+   "ats": "smartrecruiters",
+   "board": "BoschGroup",
+   "company": "Bosch",
+   "country_counts": {
+    "US": 9,
+    "DE": 7
+   }
+  },
+  {
+   "ats": "smartrecruiters",
+   "board": "Canva",
+   "company": "Canva",
+   "country_counts": {
+    "UK": 9,
+    "US": 6,
+    "AU": 13,
+    "DE": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "code": "US",
+ "name": "United States",
+ "worker_id": "worker-us",
+ "location_patterns": [
+  "united states|\\busa?\\b|,\\s?(?:al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\\b",
+  "san francisco|new york|seattle|boston|austin|palo alto|mountain view|chicago|los angeles|sunnyvale|menlo park|redmond|bellevue|cambridge, ma|washington, d\\.?c|atlanta|denver|remote[ -]+us"
+ ],
+ "candidate_status_key": "united_states",
+ "currency": "USD",
+ "eligibility_extra_conflict": [
+  "u\\.?s\\.? citizen(?:ship)? (?:is )?required",
+  "must be a u\\.?s\\.? (?:citizen|person)",
+  "(?:active|current) (?:secret|top secret|ts/sci) clearance",
+  "\\bitar\\b",
+  "green card holders? only"
+ ],
+ "document_conventions": {
+  "resume_term": "resume",
+  "pages_default": 1,
+  "photo": "never",
+  "personal_data": "no date of birth, photo, marital status"
+ },
+ "manual_sources": [
+  "LinkedIn Jobs (login; no automation)",
+  "Indeed (anti-bot; no automation)",
+  "Handshake (university login)",
+  "Your university career centre (manual)"
+ ],
+ "official_references": [
+  "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students"
+ ],
+ "eligibility": {
+  "conflict_patterns": [
+   "(?:not|unable to|cannot|can't|won't|will not|do not|does not)\\s+(?:provide|offer|support|sponsor)[^.]{0,40}(?:sponsor|visa)",
+   "without (?:the need for |requiring )?(?:current or future )?(?:visa )?sponsorship",
+   "sponsorship (?:is )?not (?:available|provided|offered)",
+   "no (?:visa )?sponsorship",
+   "must (?:already )?(?:have|hold|possess) (?:the )?(?:full |unrestricted )?(?:right|authori[sz]ation) to work",
+   "u\\.?s\\.? citizen(?:ship)? (?:is )?required",
+   "must be a u\\.?s\\.? (?:citizen|person)",
+   "(?:active|current) (?:secret|top secret|ts/sci) clearance",
+   "\\bitar\\b",
+   "green card holders? only",
+   "\\b(active|current|existing|valid)\\s+(security\\s+)?clearance\\b",
+   "\\bsecurity clearance\\b[^.]{0,30}\\b(required|must|mandatory)\\b",
+   "\\b(eligible|able) to (obtain|hold) (a )?(security )?clearance\\b",
+   "\\b(?:f-?1|stem opt|opt(?![- ]?(?:in|out))|cpt|h-?1b)\\b[^.]{0,80}\\b(?:not eligible|ineligible|not (?:be )?(?:considered|accepted|open|supported)|cannot (?:be )?(?:considered|accepted|support))",
+   "\\bnot (?:open|available|eligible) (?:to|for) (?:candidates|applicants|individuals)[^.]{0,50}\\b(?:opt(?![- ]?(?:in|out))|cpt|f-?1|h-?1b|visa|sponsorship)\\b",
+   "\\bpermanent (?:u\\.?s\\.? )?(?:work authori[sz]ation|authori[sz]ation to work|right to work)",
+   "\\bauthori[sz]ed to work.{0,50}\\bon a permanent basis",
+   "\\bwithout (?:the need for |requiring )?(?:current or future )?(?:employer|company|immigration|visa|work visa)[ -](?:\\w+ )?sponsorship",
+   "\\b(?:ability|able) to (?:obtain|acquire|hold)(?: and maintain)? (?:a |an )?(?:\\w+ ){0,2}clearance\\b",
+   "\\bexport[- ]control[^.]{0,80}\\bu\\.?s\\.? (?:person|citizen)",
+   "\\b(?:not|unable to|cannot|can't|won't|will not|do not|does not)\\s+(?:currently |presently |at this time )?(?:able to )?(?:provide|offer|support|sponsor)[^.]{0,40}(?:sponsor|visa)",
+   "\\bu\\.?s\\.? citizenship\\b[^.]{0,120}\\b(?:required|must|mandatory)\\b",
+   "\\beligib\\w* for (?:a |an )?(?:u\\.?s\\.? )?(?:government )?(?:secret |top secret |ts/sci |security )?clearance\\b"
+  ],
+  "support_patterns": [
+   "(?:we|will|can|able to) (?:provide|offer|support|sponsor)[^.]{0,30}(?:visa|sponsorship)",
+   "visa sponsorship (?:is )?(?:available|provided|offered)",
+   "\\bwe (?:do |will |can )?sponsor[^.]{0,20}\\b(?:visa|visas|h-?1b|work authori[sz]ation)",
+   "\\b(?:welcome|accept|consider|support)[^.]{0,30}\\b(?:stem opt|opt(?![- ]?(?:in|out))|f-?1)\\b"
+  ],
+  "candidate_facts_source": "KB 02_EMPLOYMENT/EMPLOYMENT_CONSTRAINTS.json (owner_reported; never document-verified)",
+  "rule": "Explicit employer conflict with owner-reported status -> REJECT. Employer silent -> MANUAL_REVIEW (eligibility unconfirmed); documents may still be prepared under the owner policy of 2026-10-12. Never infer immigration status from nationality, location or enrolment."
+ },
+ "official_references_status": "Pointers only. Not legally verified in this build; the candidate or an adviser must confirm current rules.",
+ "target_titles": [
+  "AI Engineer",
+  "Applied AI Engineer",
+  "Machine Learning Engineer",
+  "LLM Engineer",
+  "Generative AI Engineer",
+  "Agentic AI Engineer",
+  "AI Research Engineer",
+  "AI Infrastructure Engineer",
+  "Software Engineer",
+  "Software Engineer, AI/ML",
+  "Full-Stack AI Engineer",
+  "Backend Software Engineer",
+  "MLOps Engineer",
+  "ML Systems Engineer",
+  "Data Engineer",
+  "Cloud Engineer",
+  "Junior MLOps Engineer",
+  "Machine Learning Operations Engineer",
+  "ML Platform Engineer",
+  "ML Infrastructure Engineer",
+  "Model Deployment Engineer",
+  "Model Serving Engineer",
+  "ML Reliability Engineer",
+  "DevOps Engineer",
+  "Junior DevOps Engineer",
+  "Graduate DevOps Engineer",
+  "Cloud Infrastructure Engineer",
+  "Platform Engineer",
+  "Junior Platform Engineer",
+  "CI/CD Engineer",
+  "Build and Release Engineer",
+  "Cloud Automation Engineer",
+  "AI Platform Engineer",
+  "LLM Infrastructure Engineer",
+  "GPU Infrastructure Engineer",
+  "HPC Software Engineer",
+  "Research Infrastructure Engineer",
+  "AI Deployment Engineer",
+  "AI Systems Engineer",
+  "Junior Site Reliability Engineer",
+  "Graduate Site Reliability Engineer",
+  "Infrastructure Software Engineer",
+  "Systems Engineer",
+  "Production Engineer",
+  "Developer Productivity Engineer",
+  "Software Automation Engineer",
+  "Test Automation Engineer"
+ ],
+ "employment_type": "full_time_only",
+ "discovery": {
+  "max_new_per_cycle": 25,
+  "board_cache_ttl_s": 1800,
+  "pause_between_requests_s": 1.0
+ },
+ "role_families": {
+  "MLOps and ML Platforms": [
+   "MLOps Engineer",
+   "Junior MLOps Engineer",
+   "Machine Learning Operations Engineer",
+   "ML Platform Engineer",
+   "ML Systems Engineer",
+   "ML Infrastructure Engineer",
+   "Model Deployment Engineer",
+   "Model Serving Engineer",
+   "ML Reliability Engineer"
+  ],
+  "DevOps and Cloud": [
+   "DevOps Engineer",
+   "Junior DevOps Engineer",
+   "Graduate DevOps Engineer",
+   "Cloud Engineer",
+   "Cloud Infrastructure Engineer",
+   "Platform Engineer",
+   "Junior Platform Engineer",
+   "CI/CD Engineer",
+   "Build and Release Engineer",
+   "Cloud Automation Engineer"
+  ],
+  "AI Infrastructure and HPC": [
+   "AI Infrastructure Engineer",
+   "AI Platform Engineer",
+   "LLM Infrastructure Engineer",
+   "GPU Infrastructure Engineer",
+   "HPC Software Engineer",
+   "Research Infrastructure Engineer",
+   "AI Deployment Engineer",
+   "AI Systems Engineer"
+  ],
+  "Reliability and Automation": [
+   "Junior Site Reliability Engineer",
+   "Graduate Site Reliability Engineer",
+   "Infrastructure Software Engineer",
+   "Systems Engineer",
+   "Production Engineer",
+   "Developer Productivity Engineer",
+   "Software Automation Engineer",
+   "Test Automation Engineer"
+  ]
+ },
+ "_role_families": "Owner 2026-12-16: permanent MLOps/DevOps/Cloud/ML-infrastructure/reliability search families (discovery title filter rai3/discovery.py ROLE, ranking rai3/priority.py TARGET, deep-research targets, MLOps/AI-infra resume template)."
+}

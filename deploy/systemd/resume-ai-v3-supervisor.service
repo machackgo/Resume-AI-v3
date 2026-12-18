@@ -1,0 +1,9 @@
+# Linux / WSL2 (with systemd enabled) background supervisor. Install as a *user* unit: see SETUP_GUIDE.md §11.
+# %h = your home directory. Adjust the repository path if you cloned elsewhere.
+[Unit]
+Description=Resume AI v3 supervisor (recover --restart)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Resume-AI-v3
+ExecStart=%h/Resume-AI-v3/bin/rai3 recover --restart

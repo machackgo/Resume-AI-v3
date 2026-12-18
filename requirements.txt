@@ -1,0 +1,5 @@
+# Resume AI v3 runtime (Python 3.11+). Tested with the versions in brackets.
+playwright>=1.45        # [1.49] headless Chromium: PDF rendering, job pages, form preparation
+python-docx>=1.1        # [1.2]  DOCX resumes and cover letters
+jsonschema>=4.20        # [4.23] knowledge-base record validation
+pytest>=8.0             # [8.3]  test suite

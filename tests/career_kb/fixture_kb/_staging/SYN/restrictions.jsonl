@@ -1,0 +1,1 @@
+{"schema_version": 1, "restriction_id": "RST-SYN-01", "kind": "never_claim", "rule": "Never claim Kubernetes.", "pattern": "\\bkubernetes\\b", "reason": "No evidence.", "applies_to": []}

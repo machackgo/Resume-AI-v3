@@ -1,0 +1,160 @@
+{
+ "code": "AE",
+ "name": "United Arab Emirates (Dubai focus)",
+ "worker_id": "worker-ae",
+ "location_patterns": [
+  "united arab emirates|\\bu\\.?a\\.?e\\.?\\b|dubai|abu dhabi|sharjah"
+ ],
+ "preferred_cities": [
+  "Dubai"
+ ],
+ "candidate_status_key": null,
+ "currency": "AED",
+ "eligibility_extra_conflict": [
+  "uae national(?:s)? only|emirati(?:s)? only|emiratisation role",
+  "arabic (?:is )?(?:required|mandatory|essential)|fluent (?:in )?arabic",
+  "\\(\\s*(?:uae|emirati) nationals?\\s*\\)|\\bfor (?:uae|emirati) nationals\\b|\\bemirati talent\\b|\\b(?:uae|emirati) nationals? only\\b"
+ ],
+ "coverage_note": "Public employer ATS APIs expose few UAE postings (probe 2026-12-12: 15 boards with any UAE posting, mostly 1-4 each). Bayt, GulfTalent, Naukrigulf and LinkedIn are login/anti-bot platforms and are NOT automated; they are listed as manual sources.",
+ "document_conventions": {
+  "resume_term": "CV",
+  "pages_default": 1,
+  "photo": "never (some UAE employers request one; the candidate decides)",
+  "personal_data": "no date of birth, nationality, marital status unless the employer form asks — candidate answers"
+ },
+ "manual_sources": [
+  "Bayt (manual)",
+  "GulfTalent (manual)",
+  "Naukrigulf (manual)",
+  "LinkedIn Jobs (manual)",
+  "Dubai AI Campus / DIFC company pages (manual)"
+ ],
+ "official_references": [
+  "https://u.ae/en/information-and-services/jobs/working-in-uae",
+  "https://www.mohre.gov.ae/en/home.aspx"
+ ],
+ "eligibility": {
+  "conflict_patterns": [
+   "(?:not|unable to|cannot|can't|won't|will not|do not|does not)\\s+(?:provide|offer|support|sponsor)[^.]{0,40}(?:sponsor|visa)",
+   "without (?:the need for |requiring )?(?:current or future )?(?:visa )?sponsorship",
+   "sponsorship (?:is )?not (?:available|provided|offered)",
+   "no (?:visa )?sponsorship",
+   "must (?:already )?(?:have|hold|possess) (?:the )?(?:full |unrestricted )?(?:right|authori[sz]ation) to work",
+   "uae national(?:s)? only|emirati(?:s)? only|emiratisation role",
+   "arabic (?:is )?(?:required|mandatory|essential)|fluent (?:in )?arabic",
+   "\\b(active|current|existing|valid)\\s+(security\\s+)?clearance\\b",
+   "\\bsecurity clearance\\b[^.]{0,30}\\b(required|must|mandatory)\\b",
+   "\\b(eligible|able) to (obtain|hold) (a )?(security )?clearance\\b",
+   "^(?!.*\\b(plus|nice to have|bonus|advantage|preferred)\\b).*\\b(fluen\\w*|native|proficien\\w*)\\b[^.]{0,40}\\barabic\\b",
+   "\\(\\s*(?:uae|emirati) nationals?\\s*\\)|\\bfor (?:uae|emirati) nationals\\b|\\bemirati talent\\b|\\b(?:uae|emirati) nationals? only\\b"
+  ],
+  "support_patterns": [
+   "(?:we|will|can|able to) (?:provide|offer|support|sponsor)[^.]{0,30}(?:visa|sponsorship)",
+   "visa sponsorship (?:is )?(?:available|provided|offered)"
+  ],
+  "candidate_facts_source": "KB 02_EMPLOYMENT/EMPLOYMENT_CONSTRAINTS.json (owner_reported; never document-verified)",
+  "rule": "Explicit employer conflict with owner-reported status -> REJECT. Employer silent -> MANUAL_REVIEW (eligibility unconfirmed); documents may still be prepared under the owner policy of 2026-10-12. Never infer immigration status from nationality, location or enrolment."
+ },
+ "official_references_status": "Pointers only. Not legally verified in this build; the candidate or an adviser must confirm current rules.",
+ "target_titles": [
+  "AI Engineer",
+  "Applied AI Engineer",
+  "Machine Learning Engineer",
+  "LLM Engineer",
+  "Generative AI Engineer",
+  "Agentic AI Engineer",
+  "AI Research Engineer",
+  "AI Infrastructure Engineer",
+  "Software Engineer",
+  "Software Engineer, AI/ML",
+  "Full-Stack AI Engineer",
+  "Backend Software Engineer",
+  "MLOps Engineer",
+  "ML Systems Engineer",
+  "Data Engineer",
+  "Cloud Engineer",
+  "Junior MLOps Engineer",
+  "Machine Learning Operations Engineer",
+  "ML Platform Engineer",
+  "ML Infrastructure Engineer",
+  "Model Deployment Engineer",
+  "Model Serving Engineer",
+  "ML Reliability Engineer",
+  "DevOps Engineer",
+  "Junior DevOps Engineer",
+  "Graduate DevOps Engineer",
+  "Cloud Infrastructure Engineer",
+  "Platform Engineer",
+  "Junior Platform Engineer",
+  "CI/CD Engineer",
+  "Build and Release Engineer",
+  "Cloud Automation Engineer",
+  "AI Platform Engineer",
+  "LLM Infrastructure Engineer",
+  "GPU Infrastructure Engineer",
+  "HPC Software Engineer",
+  "Research Infrastructure Engineer",
+  "AI Deployment Engineer",
+  "AI Systems Engineer",
+  "Junior Site Reliability Engineer",
+  "Graduate Site Reliability Engineer",
+  "Infrastructure Software Engineer",
+  "Systems Engineer",
+  "Production Engineer",
+  "Developer Productivity Engineer",
+  "Software Automation Engineer",
+  "Test Automation Engineer"
+ ],
+ "employment_type": "full_time_only",
+ "discovery": {
+  "max_new_per_cycle": 25,
+  "board_cache_ttl_s": 1800,
+  "pause_between_requests_s": 1.0
+ },
+ "role_families": {
+  "MLOps and ML Platforms": [
+   "MLOps Engineer",
+   "Junior MLOps Engineer",
+   "Machine Learning Operations Engineer",
+   "ML Platform Engineer",
+   "ML Systems Engineer",
+   "ML Infrastructure Engineer",
+   "Model Deployment Engineer",
+   "Model Serving Engineer",
+   "ML Reliability Engineer"
+  ],
+  "DevOps and Cloud": [
+   "DevOps Engineer",
+   "Junior DevOps Engineer",
+   "Graduate DevOps Engineer",
+   "Cloud Engineer",
+   "Cloud Infrastructure Engineer",
+   "Platform Engineer",
+   "Junior Platform Engineer",
+   "CI/CD Engineer",
+   "Build and Release Engineer",
+   "Cloud Automation Engineer"
+  ],
+  "AI Infrastructure and HPC": [
+   "AI Infrastructure Engineer",
+   "AI Platform Engineer",
+   "LLM Infrastructure Engineer",
+   "GPU Infrastructure Engineer",
+   "HPC Software Engineer",
+   "Research Infrastructure Engineer",
+   "AI Deployment Engineer",
+   "AI Systems Engineer"
+  ],
+  "Reliability and Automation": [
+   "Junior Site Reliability Engineer",
+   "Graduate Site Reliability Engineer",
+   "Infrastructure Software Engineer",
+   "Systems Engineer",
+   "Production Engineer",
+   "Developer Productivity Engineer",
+   "Software Automation Engineer",
+   "Test Automation Engineer"
+  ]
+ },
+ "_role_families": "Owner 2026-12-16: permanent MLOps/DevOps/Cloud/ML-infrastructure/reliability search families (discovery title filter rai3/discovery.py ROLE, ranking rai3/priority.py TARGET, deep-research targets, MLOps/AI-infra resume template)."
+}

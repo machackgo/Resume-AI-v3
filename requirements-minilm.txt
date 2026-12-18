@@ -1,0 +1,5 @@
+# Optional: better retrieval with the MiniLM embedding model (config "kb_embedding_provider": "minilm").
+# Large install (PyTorch). The default "hashing" provider needs none of this.
+-r requirements.txt
+sentence-transformers>=3.0
+torch>=2.2

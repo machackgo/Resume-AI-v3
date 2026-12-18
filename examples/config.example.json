@@ -1,0 +1,18 @@
+{
+  "_doc": "Copy to $RAI3_HOME/config.json and keep only what you change. Every key is optional and explained in CONFIGURATION.md. config.json is re-read while workers run.",
+  "kb_root": "",
+  "kb_embedding_provider": "hashing",
+  "slots": {"llm": 1},
+  "model": "claude-opus-5-5",
+  "reviewer_model": "claude-opus-5-5",
+  "model_routing": {"extract_requirements": "claude-sonnet-5-5", "research_company": "claude-sonnet-5-5", "repair": "claude-sonnet-5-5"},
+  "daily_llm_task_budget": -1,
+  "dashboard_port": 8766,
+  "match_hold_tiers": ["C"],
+  "availability": {"confirmed": false, "statement": "Available for full-time employment from June 2027."},
+  "owner_holds": {"P00012": "waiting for my decision on relocation"},
+  "employer_application_caps": [{"name": "Example Group", "match": ["example group"], "max": 2, "chosen": []}],
+  "employer_ai_policies": {"example corp": "Example Corp asks applicants to write their own first draft"},
+  "queue_fairness": {"match_min_share": 0.25, "starve_after_min": 90},
+  "tier_b_release": {"enabled": true, "max_active": 3, "max_per_country": 2, "busy_threshold": 0.85}
+}
